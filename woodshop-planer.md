@@ -49,8 +49,10 @@ A good video but, please avoid making any machine adjustments suggested in the v
 
 If you see the stock not being pulled through the planer as your used to or issues with burn marks, excessive snip that may be an indication the planer needs some servicing, as in cleaning the rollers, in/out feed tables or changing the blades.
 
-#### Blade changing HowTo
+#### Blade changing HowTo Videos
 - <https://youtu.be/0P2G8GNewd8?si=-D5_aGr-pXDhRWs7>
+
+- <https://www.youtube.com/watch?v=ivnYGmD-NXY>
 
 #### Roller Cleaning HowTo
 - <https://youtu.be/WZrBkIyCQhA?si=8AKmsIaTRKqwGUUU>
