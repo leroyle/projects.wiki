@@ -19,6 +19,7 @@ A basic minor aid kit that contains pain relievers (aspirin, Ibuprofen) Band-Aid
 The other is a major bleeding control kit that contains a tourniquet, compression bandage, hemostatic clotting bandages. This kit should only be used when addressing major bleeding issues so as to ensure the products are available when needed.
 
 Kit content:
+
 [[/media/images/firstaid_trauma_kit.png|width="50"|First Aid Trauma Kit]]
 
 
