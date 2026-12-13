@@ -10,6 +10,18 @@
 
 ------------------------------------------------------------------------
 
+## Shop Safety and First Aid Kits
+
+There are two first aid kits in TheLab workshop area.
+A basic minor aid kit that contains pain relievers (aspirin, Ibuprofen) Band-Aids, etc. This should be the go to kit for minor cuts, scrapes.
+
+
+The other is a major bleeding control kit that contains a tourniquet, compression bandage, hemostatic clotting bandages. This kit should only be used when addressing major bleeding issues so as to ensure the products are available when needed.
+
+Kit content:
+[[/media/images/firstaid_trauma_kit.png|width="100"|First Aid Trauma Kit]]
+
+
 <a name="basic_safety_and_machine_usage_video_series"></a>
 
 ## Basic Safety and Machine Usage Video Series
