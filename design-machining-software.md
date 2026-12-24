@@ -12,6 +12,9 @@ First, of course you must either design your own custom project or find an exist
 
 For project design and G-Code generation the software used in TheLab is the Vectric Vcarve Pro Makerspace edition. There are two version of this Vcarve Pro Makerspace edition. For further information refer to the [Design Software](design-software "design_software") portion of this wiki
 
+## Carbide Motion Program Preview Warning
+[Carbide Motion Program Preview](machining-software-preview "machining_software_preview")
+
 <a name="the_machining_carving"></a>
 
 ## The Machining/Carving
